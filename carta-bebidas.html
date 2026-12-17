@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bebidas · La Carnívora · Burger &amp; Brunch · Sevilla</title>
+<meta name="description" content="Carta digital de La Carnívora: bebidas. Burger &amp; Brunch en Sevilla.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#f3e5d4;--naranja:#d17627;--verde:#1e2f2a;--menta:#a9d7a1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--crema);color:var(--verde);font-family:'Satoshi',system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+.wave{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='14'%3E%3Cpath d='M0 7 Q10 0 20 7 T40 7' fill='none' stroke='%23d17627' stroke-width='3'/%3E%3C/svg%3E") repeat-x center}
+.logo{width:min(220px,55vw);height:auto;display:block;margin-bottom:40px}
+.cta{display:inline-block;margin-top:36px;font-family:'Anton';text-transform:uppercase;letter-spacing:.06em;font-size:18px;color:var(--verde);border:2px solid var(--verde);padding:12px 28px;border-radius:999px;text-decoration:none;transition:.2s}
+.cta:hover{background:var(--verde);color:var(--crema)}
+footer{background:var(--verde);color:var(--crema);text-align:center;padding:22px;font-size:13px;letter-spacing:.08em}
+footer b{font-family:'Anton';font-weight:400;letter-spacing:.06em;font-size:15px}
+.top{display:flex;flex-direction:column;align-items:center;padding:34px 20px 8px}
+.top .logo{width:min(170px,44vw);margin-bottom:22px}
+.nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.nav a{font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:17px;padding:10px 24px;border-radius:999px;text-decoration:none;color:var(--verde);border:2px solid var(--verde);transition:.2s}
+.nav a.on{background:var(--verde);color:var(--crema)}
+.nav a:hover{background:var(--naranja);border-color:var(--naranja);color:var(--crema)}
+.wrap{width:100%;max-width:640px;margin:0 auto;padding:8px 22px 40px;flex:1}
+h2{font-family:'Satoshi','DM Sans',system-ui,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.55em;font-size:17px;margin:34px 0 14px;text-align:left}
+.sep{width:100%;margin:0 0 26px}
+.note{font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:14px;color:var(--naranja);margin:-6px 0 26px}
+.it{margin-bottom:30px}
+.r{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+h3{font-family:'Anton',sans-serif;font-weight:400;font-size:24px;line-height:1.1;letter-spacing:.01em;display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.pr{font-family:'Anton',sans-serif;font-size:24px;white-space:nowrap}
+.it p{font-size:16.5px;line-height:1.5;margin-top:6px;max-width:34em}
+.tg{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.05em;font-size:11.5px;line-height:1;padding:5px 11px;border-radius:999px;background:var(--naranja);color:var(--crema);display:inline-flex;align-items:center;gap:5px;transform:translateY(-1px)}
+.tg.v{background:var(--crema);color:var(--verde)}
+.lf{width:13px;height:13px}
+.veg{background:var(--verde);color:var(--crema);border-radius:26px;padding:26px 24px 4px;margin:34px 0 10px}
+.veg .it:last-child{margin-bottom:22px}
+.more{text-align:center;margin-top:40px}
+.more .cta{margin-top:0}
+.pie{font-size:13px;opacity:.7;text-align:center;margin-top:26px}
+@media(min-width:700px){h3,.pr{font-size:27px}.it p{font-size:17.5px}}
+.paper::before{content:"";position:fixed;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .12 0 0 0 0 .18 0 0 0 0 .16 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.07;pointer-events:none;z-index:50;mix-blend-mode:multiply}
+.wrap h2{margin-top:44px}.wrap h2:first-child{margin-top:34px}
+h4{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:15px;color:var(--naranja);margin:4px 0 6px}
+.dl{margin-bottom:22px}
+.dr{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:8px 0;border-bottom:1px dotted rgba(30,47,42,.35)}
+.dn{font-family:'Anton',sans-serif;font-size:19px;letter-spacing:.01em;line-height:1.2}
+.dn small{font-family:'Satoshi',sans-serif;font-size:13px;font-weight:500;opacity:.7;margin-left:8px;text-transform:none;letter-spacing:0}
+.dp{font-family:'Anton',sans-serif;font-size:19px;white-space:nowrap;text-align:right}
+.pl{font-family:'Satoshi',sans-serif;font-size:12px;opacity:.7;margin-left:8px;text-transform:uppercase;letter-spacing:.06em}
+.dp .pl:first-child{margin-left:0}
+@media(min-width:700px){.dn,.dp{font-size:21px}}
+</style>
+</head>
+<body class="paper">
+<div class="wave"></div>
+<header class="top"><a href="index.html" aria-label="Inicio"><img class="logo" src="logo.svg" alt="La Carnívora · Burger &amp; Brunch"></a><nav class="nav"><a href="carta-hamburguesas.html">Hamburguesas</a><a href="carta-entrantes.html">Entrantes</a><a href="carta-bebidas.html" class=on>Bebidas</a></nav></header>
+<div class="wrap">
+<h2>Vinos</h2>
+<div class="wave sep"></div>
+<div class="dl">
+<div class="dr"><span class="dn">RUEDA VERDEJO</span><span class="dp"><span class="pl">Copa</span> <span class="pv">3,20</span> <span class="pl">Botella</span> <span class="pv">18,00</span></span></div>
+<div class="dr"><span class="dn">RIOJA CRIANZA</span><span class="dp"><span class="pl">Copa</span> <span class="pv">3,50</span> <span class="pl">Botella</span> <span class="pv">21,00</span></span></div>
+<div class="dr"><span class="dn">ROBLE</span><span class="dp"><span class="pl">Copa</span> <span class="pv">3,20</span> <span class="pl">Botella</span> <span class="pv">19,00</span></span></div>
+</div>
+<h2>Cócteles</h2>
+<div class="wave sep"></div>
+<div class="dl">
+<div class="dr"><span class="dn">MOJITO</span><span class="dp"><span class="pv">7,50</span></span></div>
+<div class="dr"><span class="dn">PIÑA COLADA</span><span class="dp"><span class="pv">7,50</span></span></div>
+<div class="dr"><span class="dn">FERNANDITO</span><span class="dp"><span class="pv">7,50</span></span></div>
+<div class="dr"><span class="dn">APEROL SPRITZ</span><span class="dp"><span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">SANGRÍA</span><span class="dp"><span class="pl">Copa</span> <span class="pv">6,50</span> <span class="pl">Jarra</span> <span class="pv">15,00</span></span></div>
+</div>
+<h2>Alcohol y licores</h2>
+<div class="wave sep"></div>
+<h4>Ron</h4>
+<div class="dl">
+<div class="dr"><span class="dn">RON BARCELÓ</span><span class="dp"><span class="pv">7,00</span></span></div>
+<div class="dr"><span class="dn">RON SANTA TERESA</span><span class="dp"><span class="pv">7,00</span></span></div>
+<div class="dr"><span class="dn">RON BRUGAL</span><span class="dp"><span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">RON MIEL AREHUCAS</span><span class="dp"><span class="pv">6,00</span></span></div>
+<div class="dr"><span class="dn">RON HAVANA</span><span class="dp"><span class="pv">6,50</span></span></div>
+</div>
+<h4>Whisky</h4>
+<div class="dl">
+<div class="dr"><span class="dn">RED LABEL</span><span class="dp"><span class="pv">7,00</span></span></div>
+<div class="dr"><span class="dn">WHITE LABEL</span><span class="dp"><span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">DYC 8</span><span class="dp"><span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">FOUR ROSES</span><span class="dp"><span class="pv">9,00</span></span></div>
+<div class="dr"><span class="dn">JAMESON</span><span class="dp"><span class="pv">9,00</span></span></div>
+</div>
+<h4>Ginebra</h4>
+<div class="dl">
+<div class="dr"><span class="dn">LARIOS</span><span class="dp"><span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">BOMBAY SAPPHIRE</span><span class="dp"><span class="pv">8,50</span></span></div>
+<div class="dr"><span class="dn">BEEFEATER BLACK</span><span class="dp"><span class="pv">7,00</span></span></div>
+</div>
+<h4>Otros</h4>
+<div class="dl">
+<div class="dr"><span class="dn">RIVES</span><span class="dp"><span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">SMIRNOFF</span><span class="dp"><span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">MALIBU</span><span class="dp"><span class="pv">7,00</span> <span class="pl">Con piña</span> <span class="pv">7,50</span></span></div>
+<div class="dr"><span class="dn">AMARGUINHA<small>Solo hielo</small></span><span class="dp"><span class="pv">5,00</span></span></div>
+<div class="dr"><span class="dn">FERNET BRANCA</span><span class="dp"><span class="pv">7,00</span></span></div>
+<div class="dr"><span class="dn">LICOR 43</span><span class="dp"><span class="pv">7,00</span></span></div>
+<div class="dr"><span class="dn">BAILEYS</span><span class="dp"><span class="pv">7,00</span></span></div>
+<div class="dr"><span class="dn">LICOR DE HIERBAS<small>Solo hielo</small></span><span class="dp"><span class="pv">4,50</span></span></div>
+<div class="dr"><span class="dn">CREMA DE ORUJO<small>Solo hielo</small></span><span class="dp"><span class="pv">4,50</span></span></div>
+<div class="dr"><span class="dn">JÄGERMEISTER</span><span class="dp"><span class="pv">7,50</span></span></div>
+<div class="dr"><span class="dn">MARTINI</span><span class="dp"><span class="pl">Copa</span> <span class="pv">8,50</span> <span class="pl">Solo hielo</span> <span class="pv">6,50</span></span></div>
+<div class="dr"><span class="dn">MIURA<small>Solo hielo</small></span><span class="dp"><span class="pv">4,50</span></span></div>
+<div class="dr"><span class="dn">PACHARÁN</span><span class="dp"><span class="pv">4,50</span></span></div>
+<div class="dr"><span class="dn">CHUPITOS</span><span class="dp"><span class="pv">3,50</span></span></div>
+</div>
+<h2>Cervezas</h2>
+<div class="wave sep"></div>
+<div class="dl">
+<div class="dr"><span class="dn">CAÑA ALHAMBRA</span><span class="dp"><span class="pv">1,70</span></span></div>
+<div class="dr"><span class="dn">CORTADA ALHAMBRA</span><span class="dp"><span class="pv">1,90</span></span></div>
+<div class="dr"><span class="dn">DOBLE ALHAMBRA</span><span class="dp"><span class="pv">3,00</span></span></div>
+<div class="dr"><span class="dn">MACETA DE CERVEZA ALHAMBRA</span><span class="dp"><span class="pv">3,40</span></span></div>
+<div class="dr"><span class="dn">ALHAMBRA SIN ALCOHOL PEQUEÑA</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">ALHAMBRA SIN ALCOHOL TERCIO</span><span class="dp"><span class="pv">2,70</span></span></div>
+<div class="dr"><span class="dn">TINTO DE VERANO</span><span class="dp"><span class="pv">2,50</span></span></div>
+<div class="dr"><span class="dn">ALHAMBRA RESERVA 1925</span><span class="dp"><span class="pv">3,20</span></span></div>
+<div class="dr"><span class="dn">ALHAMBRA RESERVA ROJA 1925</span><span class="dp"><span class="pv">3,20</span></span></div>
+<div class="dr"><span class="dn">SAN MIGUEL SIN GLUTEN</span><span class="dp"><span class="pv">2,80</span></span></div>
+<div class="dr"><span class="dn">RADLER</span><span class="dp"><span class="pv">2,80</span></span></div>
+<div class="dr"><span class="dn">MAGNA 0,0</span><span class="dp"><span class="pv">2,80</span></span></div>
+</div>
+<h2>Refrescos</h2>
+<div class="wave sep"></div>
+<div class="dl">
+<div class="dr"><span class="dn">7UP</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">AGUA MINERAL</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">AGUA CON GAS</span><span class="dp"><span class="pv">2,50</span></span></div>
+<div class="dr"><span class="dn">AQUARIUS LIMÓN</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">AQUARIUS NARANJA</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">FANTA LIMÓN</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">FANTA NARANJA</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">COCA-COLA</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">COCA-COLA ZERO</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">COCA-COLA ZERO ZERO</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">NESTEA</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">NESTEA MARACUYÁ</span><span class="dp"><span class="pv">2,50</span></span></div>
+<div class="dr"><span class="dn">TÓNICA</span><span class="dp"><span class="pv">2,30</span></span></div>
+</div>
+<h2>Zumos y batidos</h2>
+<div class="wave sep"></div>
+<div class="dl">
+<div class="dr"><span class="dn">ZUMO DE PIÑA</span><span class="dp"><span class="pv">1,90</span></span></div>
+<div class="dr"><span class="dn">ZUMO DE NARANJA</span><span class="dp"><span class="pv">1,90</span></span></div>
+<div class="dr"><span class="dn">ZUMO DE MELOCOTÓN</span><span class="dp"><span class="pv">1,90</span></span></div>
+<div class="dr"><span class="dn">BATIDO DE CHOCOLATE</span><span class="dp"><span class="pv">1,90</span></span></div>
+<div class="dr"><span class="dn">BATIDO DE VAINILLA</span><span class="dp"><span class="pv">1,90</span></span></div>
+<div class="dr"><span class="dn">BATIDO DE FRESA</span><span class="dp"><span class="pv">1,90</span></span></div>
+</div>
+<h2>Cafés e infusiones</h2>
+<div class="wave sep"></div>
+<div class="dl">
+<div class="dr"><span class="dn">CAFÉ CON LECHE</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">CAFÉ SIN LACTOSA</span><span class="dp"><span class="pv">1,70</span></span></div>
+<div class="dr"><span class="dn">CAFÉ SOJA</span><span class="dp"><span class="pv">1,70</span></span></div>
+<div class="dr"><span class="dn">CORTADO</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">CAFÉ BOMBÓN</span><span class="dp"><span class="pv">1,80</span></span></div>
+<div class="dr"><span class="dn">MANCHADO</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">CAFÉ SOLO</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">SOLO DOBLE</span><span class="dp"><span class="pv">1,80</span></span></div>
+<div class="dr"><span class="dn">AMERICANO</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">EXPRESO</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">CAPUCHINO</span><span class="dp"><span class="pv">2,30</span></span></div>
+<div class="dr"><span class="dn">DESCAFEINADO DE LECHE</span><span class="dp"><span class="pv">1,50</span></span></div>
+<div class="dr"><span class="dn">DESCAFEINADO BOMBÓN</span><span class="dp"><span class="pv">1,70</span></span></div>
+<div class="dr"><span class="dn">DESCAFEINADO SOBRE SIN LACTOSA</span><span class="dp"><span class="pv">1,60</span></span></div>
+<div class="dr"><span class="dn">COLACAO</span><span class="dp"><span class="pv">1,90</span></span></div>
+<div class="dr"><span class="dn">VASO DE LECHE</span><span class="dp"><span class="pv">1,40</span></span></div>
+<div class="dr"><span class="dn">INFUSIONES</span><span class="dp"><span class="pv">1,70</span></span></div>
+<div class="dr"><span class="dn">TÉ</span><span class="dp"><span class="pv">1,70</span></span></div>
+<div class="dr"><span class="dn">ROOIBOS</span><span class="dp"><span class="pv">1,90</span></span></div>
+</div>
+<p class="pie">Precios en euros, IVA incluido.</p>
+<div class="more"><a class="cta" href="carta-hamburguesas.html">Ver hamburguesas</a></div>
+</div>
+<footer><b>LA CARNÍVORA</b> &nbsp;·&nbsp; Burger &amp; Brunch &nbsp;·&nbsp; Sevilla</footer>
+<script src="i18n.js"></script>
+</body>
+</html>
