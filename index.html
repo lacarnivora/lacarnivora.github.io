@@ -14,7 +14,8 @@ body{background:var(--menta);color:var(--verde);font-family:'Satoshi',system-ui,
 .wave{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='14'%3E%3Cpath d='M0 7 Q10 0 20 7 T40 7' fill='none' stroke='%23d17627' stroke-width='3'/%3E%3C/svg%3E") repeat-x center}
 main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 24px}
 .logo{width:min(220px,55vw);height:auto;display:block;margin-bottom:40px}
-h1{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(52px,13vw,120px);line-height:.95;letter-spacing:.01em;color:var(--verde)}
+h1{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(52px,13vw,120px);line-height:.95;letter-spacing:.01em}
+h1 span{color:var(--naranja);-webkit-text-stroke:0}h1{color:var(--verde)}
 .cta{display:inline-block;margin-top:36px;font-family:'Anton';text-transform:uppercase;letter-spacing:.06em;font-size:18px;color:var(--verde);border:2px solid var(--verde);padding:12px 28px;border-radius:999px;text-decoration:none;transition:.2s}
 .cta:hover{background:var(--verde);color:var(--crema)}
 footer{background:var(--verde);color:var(--crema);text-align:center;padding:22px;font-size:13px;letter-spacing:.08em}
@@ -25,14 +26,14 @@ footer b{font-family:'Anton';font-weight:400;letter-spacing:.06em;font-size:15px
 .btn.o{background:var(--naranja);border-color:var(--naranja)}
 .btn:hover{transform:translateY(-2px)}
 body.land main{padding:40px 24px 56px}
-body.land .logo{width:min(300px,62vw);margin-bottom:clamp(28px,5vh,52px)}
+body.land .logo{width:min(210px,50vw);margin-bottom:clamp(28px,5vh,52px)}
 body.land h1{font-size:clamp(56px,min(16vw,14vh),150px);line-height:1.06;letter-spacing:.005em}
 body.land h1 span{display:block;color:var(--verde)}
 body.land h1 span.o{color:var(--naranja)}
 .btns{gap:14px;margin-top:clamp(32px,6vh,56px)}
 .btn{font-size:clamp(20px,2.4vw,26px);padding:15px 36px;min-width:min(240px,80vw);text-align:center}
 @media(max-width:520px){.btns{flex-direction:column;align-items:center;width:100%}.btn{width:100%;max-width:320px}}
-@media(min-width:900px){body.land main{padding:56px 48px 72px}body.land .logo{width:340px}}
+@media(min-width:900px){body.land main{padding:56px 48px 72px}body.land .logo{width:240px}}
 </style>
 </head>
 <body class="paper land">
